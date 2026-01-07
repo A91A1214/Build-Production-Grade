@@ -1,3 +1,6 @@
+require("@nomicfoundation/hardhat-chai-matchers");
+const { expect } = require("chai");
+
 const { ethers, upgrades } = require("hardhat");
 
 async function main() {
